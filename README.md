@@ -1,6 +1,11 @@
 # Atlas Sidebar for Paseo
 
-Map your pinned workspaces, connected hosts, projects, chats, and terminals across every machine in [Paseo](https://paseo.sh). By default Atlas Sidebar organizes your work by **Host**, and lets you switch in one click to **Provider**, **Date**, **Label**, **Status**, or **Host (flat)** — keeping a consistent **Project → Workspace** hierarchy across every grouping lens.
+[![npm version](https://img.shields.io/npm/v/@sungjun1116/paseo-atlas-sidebar)](https://www.npmjs.com/package/@sungjun1116/paseo-atlas-sidebar)
+[![Paseo Marketplace](https://img.shields.io/badge/Paseo-Marketplace-2563eb)](https://paseo.sh/plugins/sungjun1116/atlas-sidebar)
+[![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Requires Paseo 0.23.2 or later](https://img.shields.io/badge/Paseo-%E2%89%A50.23.2-555)](https://paseo.sh)
+
+Map your pinned workspaces, connected hosts, projects, chats, and terminals across every machine in [Paseo](https://paseo.sh). Atlas Sidebar groups your work by **Host** by default. Switch in one click to **Provider**, **Date**, **Label**, **Status**, or **Host (flat)**. All views keep the **Project → Workspace** hierarchy except **Host (flat)**, which lists workspaces directly.
 
 ![Atlas Sidebar showing pinned workspaces, multi-host project hierarchy, OS icons, and expanded chats and terminals](assets/listing-01-atlas.jpg)
 
@@ -8,13 +13,44 @@ Map your pinned workspaces, connected hosts, projects, chats, and terminals acro
 
 ## Install
 
-Requires Paseo 0.23.2 or later.
+Requires **Paseo 0.23.2** or later.
+
+Install [Atlas Sidebar from the Paseo Marketplace](https://paseo.sh/plugins/sungjun1116/atlas-sidebar) or run the following command to install the same reviewed version.
+
+```bash
+paseo plugin add sungjun1116/atlas-sidebar
+```
+
+Then open **Settings → Sidebar → Sidebar view → Atlas Sidebar**. Switch back to Paseo's built-in sidebar from the same menu or via the **Toggle Atlas Sidebar** Command Center action. The interface automatically follows Paseo's language in English, Korean, Japanese, and Simplified Chinese.
+
+<details>
+<summary>Alternative installation methods</summary>
+
+Direct installs may include changes that have not yet been reviewed for the Paseo Marketplace. Choose one source.
+
+**Latest release on [npm](https://www.npmjs.com/package/@sungjun1116/paseo-atlas-sidebar)**
+
+```bash
+paseo plugin add npm:@sungjun1116/paseo-atlas-sidebar
+```
+
+**Latest code from GitHub**
 
 ```bash
 paseo plugin add git:https://github.com/sungjun1116/paseo-atlas-sidebar.git
 ```
 
-Then open **Settings → Sidebar → Sidebar view → Atlas Sidebar**. Switch back to Paseo's built-in sidebar from the same menu or via the **Toggle Atlas Sidebar** Command Center action. The interface automatically follows Paseo's language in English, Korean, Japanese, and Simplified Chinese.
+</details>
+
+## Update
+
+Check for updates in Paseo's **Plugins** screen or review and apply updates from the command line.
+
+```bash
+paseo plugin update atlas-sidebar
+```
+
+Marketplace installations follow the version approved by Paseo. Direct npm installations follow npm releases. If you installed Atlas Sidebar under a custom ID, use the ID shown by `paseo plugin ls`.
 
 ## Key capabilities
 
