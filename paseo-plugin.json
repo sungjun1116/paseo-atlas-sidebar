@@ -1,0 +1,28 @@
+{
+  "id": "atlas-sidebar",
+  "name": "Atlas Sidebar",
+  "description": "Map pinned workspaces, hosts, projects, chats, and terminals in Paseo with multi-lens grouping, live status peeks, and a live settings studio.",
+  "translations": {
+    "ko": {
+      "name": "Atlas Sidebar",
+      "description": "고정 워크스페이스, 호스트, 프로젝트, 대화, 터미널을 한눈에 조망하고 프로바이더·날짜·레이블별 그룹화와 실시간 미리보기 설정을 제공하는 Paseo 사이드바입니다."
+    },
+    "ja": {
+      "name": "Atlas Sidebar",
+      "description": "ピン留めワークスペース、ホスト、プロジェクト、チャット、ターミナルを横断管理し、プロバイダー・日付・ラベル別グループ化とライブプレビュー設定を備えた Paseo サイドバーです。"
+    },
+    "zh-CN": {
+      "name": "Atlas Sidebar",
+      "description": "以主机与项目为主视图纵览固定工作区、对话与终端，支持按提供商、活动日期和标签跨主机分组，并内置实时预览样式工作室。"
+    }
+  },
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/listing-01-atlas.jpg",
+    "assets/listing-02-lenses.jpg",
+    "assets/listing-03-settings.jpg"
+  ],
+  "requirements": {
+    "paseo": ">=0.23.2"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "atlas-sidebar",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Map pinned workspaces, hosts, projects, chats, and terminals in Paseo with multi-lens grouping, live status peeks, and a live settings studio.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sungjun1116/paseo-atlas-sidebar.git"
+  },
+  "homepage": "https://github.com/sungjun1116/paseo-atlas-sidebar#readme",
+  "bugs": {
+    "url": "https://github.com/sungjun1116/paseo-atlas-sidebar/issues"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "README.md",
+    "LICENSE",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "index.client.tsx",
+    "client/",
+    "shared/",
+    "assets/"
+  ],
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "sidebar",
+    "multi-host",
+    "atlas",
+    "workspaces",
+    "coding-agents"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.23.2",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^20.9.0",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}
