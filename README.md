@@ -75,6 +75,10 @@ Marketplace installations follow the version approved by Paseo. Direct npm insta
 
 Atlas Sidebar is a client-only plugin with no daemon subprocess and collects no telemetry. It reads workspace, project, agent, and terminal state solely through Paseo's plugin API and stores UI preferences locally on your device. See [Data access and limits](OVERVIEW.md#data-access-and-limits).
 
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) to report a bug, suggest a feature, improve translations, or test a change in Paseo.
+
 ## Development
 
 ```bash
